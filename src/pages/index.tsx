@@ -96,17 +96,17 @@ export default function Home() {
         <Hero/>
         
 
-      {/*<motion.div
+      <motion.div
         className="min-w-screen text-gray-900 p-6 rounded-2xl shadow-2xl md:my-10"
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5, delay: 0.5 }}
       >
 
-            <Testimonials />
+            {/* <Testimonials /> */}
       <      Countdown />
       </motion.div>
-      */}
+     
 
 
         {/* Waitlist Form */}
